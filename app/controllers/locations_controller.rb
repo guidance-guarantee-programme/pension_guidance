@@ -39,7 +39,7 @@ class LocationsController < ApplicationController
   def retrieve_locations # rubocop:disable Metrics/MethodLength
     @locations = begin
       Locations
-        .nearest_to_postcode(@postcode, limit: NEAREST_LIMIT)
+        .nearest_to_postcode(@postcode)
         .reject(&:hidden_booking_location?)
         .map do |location|
         LocationSearchResultDecorator.new(location)
