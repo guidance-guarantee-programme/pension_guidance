@@ -20,8 +20,8 @@ GIT
 
 GIT
   remote: https://github.com/guidance-guarantee-programme/output-templates.git
-  revision: 2a0fa20411bae32f1fced9332cc20c36ce47c801
-  ref: 2a0fa20
+  revision: 6b7c44a344caee18c1329cd5a50041fe198ca4be
+  ref: 6b7c44a
   specs:
     output-templates (7.7.0)
       actionview
